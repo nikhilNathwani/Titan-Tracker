@@ -14,7 +14,7 @@ export const jsonLd = {
 	operatingSystem: "All",
 	author: {
 		"@type": "Person",
-		name: "Nikhil Nathwani",
+		name: "Nik Nathwani",
 	},
 	about: {
 		"@type": "TVSeries",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 		"titan stats",
 		"chef competition stats",
 	],
-	authors: [{ name: "Nikhil Nathwani" }],
+	authors: [{ name: "Nik Nathwani" }],
 	alternates: {
 		canonical: `${SITE_URL}/`,
 	},

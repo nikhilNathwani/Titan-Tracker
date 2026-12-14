@@ -7,12 +7,12 @@ export default function SiteFooter() {
 				<p>Made by a fan of the show.</p>
 				<div className={styles.links}>
 					<a
-						href="https://nikhilnathwani.com"
+						href="https://niknathwani.com"
 						target="_blank"
 						rel="noopener noreferrer"
 						className={styles.link}
 					>
-						nikhilnathwani.com
+						niknathwani.com
 					</a>
 				</div>
 			</div>

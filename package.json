@@ -26,7 +26,7 @@
 		"postgresql",
 		"sports-stats"
 	],
-	"author": "Nikhil Nathwani (https://nikhilnathwani.com)",
+	"author": "Nik Nathwani (https://niknathwani.com)",
 	"license": "UNLICENSED",
 	"dependencies": {
 		"@fortawesome/fontawesome-svg-core": "^7.2.0",
