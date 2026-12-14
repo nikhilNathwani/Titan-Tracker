@@ -37,7 +37,7 @@ export default function SiteNav({
 					Titan Tracker
 				</span>
 				<a
-					href="https://buymeacoffee.com/nikhilnathwani"
+					href="https://buymeacoffee.com/niknathwani"
 					target="_blank"
 					rel="noopener noreferrer"
 					id="bmcBtn"
