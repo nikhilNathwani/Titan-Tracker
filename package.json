@@ -6,7 +6,7 @@
 	"homepage": "https://triple-threat.vercel.app",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/nikhilNathwani/Titan-Tracker"
+		"url": "https://github.com/nikNathwani/Titan-Tracker"
 	},
 	"scripts": {
 		"dev": "next dev",
